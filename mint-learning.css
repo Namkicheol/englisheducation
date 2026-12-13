@@ -109,6 +109,12 @@
     white-space:normal;
     overflow-wrap:anywhere;
   }
+  .etwiki-learning #back-btn.has-explicit-return{
+    position:fixed!important;
+    transform:translateX(-50%)!important;
+    margin:0!important;
+    z-index:1000!important;
+  }
 }
 
 /* Shared clickable exam-year badges: same treatment as the SLA chapter. */

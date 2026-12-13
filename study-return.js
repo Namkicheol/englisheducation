@@ -29,6 +29,7 @@
 
     var params = new URLSearchParams(window.location.search);
     var explicitReturn = allowedReturnUrl(params.get('returnTo'));
+    if (explicitReturn) link.classList.add('has-explicit-return');
     var returnCardId = null;
     ['return', 'rid', 'id'].some(function (key) {
       var candidate = params.get(key);
